@@ -1,4 +1,4 @@
-## Welcome to the lap3 wiki!
+## Welcome to the Text File Operation App wiki!
 
 Here you can see the associated documentation.
 * [Requirements]()
