@@ -1,5 +1,5 @@
 ##  This document gives the design of the software.
-**Environment**
+## Environment
 * The implementation is in Python 3, with Tkinter used for creating GUI applications.
 *  NumPy, a python library has been used for working with arrays and has been utilised to perform a number of mathematical operations on arrays such as statistical routines like finding frequencies, etc. 
 * Matplotib another python library has been used for data visualization, used for making 2D plots(histogram has been plotted here) from data in arrays.
